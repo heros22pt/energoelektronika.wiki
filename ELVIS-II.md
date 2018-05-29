@@ -1,0 +1,1 @@
+Celem projektu jest stworzenie układu płytek bazujących na ELVIS II i mogących się przydać młodszym pokoleniom.
